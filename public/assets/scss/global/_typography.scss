@@ -1,0 +1,305 @@
+html,
+body {
+    @include fontCalcSize(16, 12);
+    font-family: $primaryFont;
+    color: $black;
+    font-weight: 400;
+}
+
+p {
+    @include fontCalcSize(19, 14);
+    font-family: $secondaryFont;
+    color: $black;
+    font-weight: 400;
+    line-height: 1.6;
+    margin: 0 0 20px 0;
+}
+
+h1,.h1 {
+    @include fontCalcSize(62, 25);
+    color: $white;
+    font-weight: 700;
+    line-height: normal;
+    margin: 0 0 20px 0;
+}
+h2 {
+    @include fontCalcSize(40, 22);
+    color: $white;
+    font-weight: 400;
+    line-height: normal;
+    margin: 0 0 20px 0;
+    text-transform: capitalize;
+}
+h3 {
+    @include fontCalcSize(55, 25);
+    color: $black;
+    font-weight: 700;
+    line-height: normal;
+    margin: 0 0 20px 0;
+    text-transform: uppercase;
+}
+
+h4 {
+    @include fontCalcSize(36, 20);
+    color: $black;
+    font-weight: 700;
+    line-height: normal;
+    margin: 0 0 20px 0;
+    text-transform: uppercase;
+}
+
+h5 {
+    @include fontCalcSize(28, 16);
+    color: $black;
+    font-weight: 700;
+    line-height: normal;
+    margin: 0 0 20px 0;
+}
+h6 {
+ 
+    @include fontCalcSize(24, 14);
+    color: $black;
+    font-weight: 700;
+    line-height: normal;
+    margin: 0 0 20px 0;
+}
+
+.heading {
+    margin-bottom: 50px;
+    h3 {
+        @include fontCalcSize(55, 25);
+        color: $black;
+        font-weight: 600;
+        line-height: normal;
+        margin: 0;
+        text-transform: uppercase;
+    }
+    >span{
+        color: $black;
+        font-size: 40px;
+        @include fontCalcSize(40, 22);
+        font-weight: 400;
+        letter-spacing: 7px;
+        text-transform: uppercase;
+        margin: 7px 0;
+        display: block;
+    }
+    @media(max-width:575px){
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 30px;
+        h3{
+            margin-bottom: 10px;
+        }
+    }
+}
+.trend-link{
+    a{
+        color: $black;
+        @include fontCalcSize(20, 14);
+        font-weight: 500;
+        font-style: normal;
+        i{
+            @include fontCalcSize(16, 12);
+        }
+    }
+}
+
+.s-font{
+    font-family: $secondaryFont;
+}
+.fw{
+    &-3{
+        font-weight: 300;
+    }
+    &-4{
+        font-weight: 400 !important;
+    }
+    &-5{
+        font-weight: 500 !important;
+    }
+    &-6{
+        font-weight: 600 !important;
+    }
+    &-7{
+        font-weight: 700 !important;
+    }
+    &-7{
+        font-weight: 800 !important;
+    }
+}
+
+.lh{
+    &-7{
+        line-height: .7 !important; 
+    }
+    &-8{
+        line-height: .8; 
+    }
+    &-9{
+        line-height: .9 !important; 
+    }
+    &-1{
+        line-height: 1 !important; 
+    }
+    &-12{
+        line-height: 1.2; 
+    }
+    &-13{
+        line-height: 1.3; 
+    }
+    &-14{
+        line-height: 1.4; 
+    }
+    &-15{
+        line-height: 1.5; 
+    }
+    &-16{
+        line-height: 1.6; 
+    }
+    &-17{
+        line-height: 1.7; 
+    }
+    &-18{
+        line-height: 1.8; 
+    }
+    &-19{
+        line-height: 1.9; 
+    }
+    &-20{
+        line-height: 2; 
+    }
+}
+
+.f{
+    &-10{
+        @include fontCalcSize(10, 8);
+    }
+    &-11{
+        @include fontCalcSize(11, 8);
+    }
+    &-12{
+        @include fontCalcSize(12, 9);
+    }
+    &-13{
+        @include fontCalcSize(13, 10);
+    }
+    &-14{
+        @include fontCalcSize(14, 10);
+    }
+    &-15{
+        @include fontCalcSize(15, 11);
+    }
+    &-16{
+        @include fontCalcSize(16, 12);
+    }
+    &-17{
+        @include fontCalcSize(17, 13);
+    }
+    &-18{
+        @include fontCalcSize(18, 13);
+    }
+    &-19{
+        @include fontCalcSize(19, 13);
+    }
+    &-20{
+        @include fontCalcSize(20, 13);
+    }
+    &-21{
+        @include fontCalcSize(21, 14);
+    }
+    &-22{
+        @include fontCalcSize(22, 14);
+    }
+    &-23{
+        @include fontCalcSize(23, 12);
+    }
+    &-24{
+        @include fontCalcSize(24, 13);
+    }
+    &-25{
+        @include fontCalcSize(25, 13);
+    }
+    &-26{
+        @include fontCalcSize(26, 14);
+    }
+    &-27{
+        @include fontCalcSize(27, 15);
+    }
+    &-28{
+        @include fontCalcSize(28, 15, !important);
+    }
+    &-29{
+        @include fontCalcSize(29, 15);
+    }
+    &-30{
+        @include fontCalcSize(30, 20, !important);
+    }
+    &-32{
+        @include fontCalcSize(32, 15);
+    }
+    &-34{
+        @include fontCalcSize(34, 15);
+    }
+    &-35{
+        @include fontCalcSize(35, 20, !important);
+    }
+    &-38{
+        @include fontCalcSize(38, 22, !important);
+    }
+    &-40{
+        @include fontCalcSize(40, 24);
+    }
+    &-42{
+        @include fontCalcSize(42, 24);
+    }
+    &-47{
+        @include fontCalcSize(47, 25, !important);
+    }
+    &-49{
+        @include fontCalcSize(49, 26);
+    }
+    &-53{
+        @include fontCalcSize(53, 22);
+    }
+    &-55{
+        @include fontCalcSize(55, 24);
+    }
+    &-58{
+        @include fontCalcSize(58, 26);
+    }
+    &-60{
+        @include fontCalcSize(60, 24);
+    }
+    &-69{
+        @include fontCalcSize(69, 35);
+    }
+    &-80{
+        @include fontCalcSize(80, 40);
+    }
+    &-85{
+        @include fontCalcSize(85, 30);
+    }
+    &-95{
+        @include fontCalcSize(95, 30);
+    }
+    &-105{
+        @include fontCalcSize(105, 35);
+    }
+    &-135{
+        @include fontCalcSize(135, 35);
+    }
+    &-95{
+        @include fontCalcSize(85, 45);
+
+    }
+    &-190{
+        @include fontCalcSize(190, 50, !important);
+    }
+    &-243{
+        @include fontCalcSize(243, 30, !important);
+    }
+}
+.cl-white {
+    color: $white !important;
+}

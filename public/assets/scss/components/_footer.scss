@@ -1,0 +1,353 @@
+.sec-footertop {
+  background-position: center;
+  background-size: cover;
+  padding: 0;
+  position: relative;
+
+  .footer-content {
+    padding-top: 50px;
+    position: relative;
+    padding-bottom: 80px;
+
+    @media (max-width: 991px) {
+      padding-top: 50px;
+    }
+  }
+
+  .h5 {
+    margin-bottom: 10px;
+    padding-top: 15px;
+  }
+  .left-f-box {
+    height: 100%;
+    width: 34.8%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    @media (max-width: 1440px) {
+      width: 33.6%;
+    }
+    @media (max-width: 991px) {
+      width: 100%;
+    }
+  }
+
+  .right-f-box {
+    height: 100%;
+    width: 64.8%;
+    position: absolute;
+    right: 0;
+    top: 0;
+    @media (max-width: 1440px) {
+      width: 65.9%;
+    }
+    @media (max-width: 991px) {
+      display: none;
+    }
+  }
+}
+
+.logo-widget {
+  a {
+    display: inline-block;
+  }
+
+  // img {
+  //   height: 40px;
+  // }
+
+  p {
+    @include fontCalcSize(20, 18);
+    color: $white;
+    margin: 15px 0 0 0;
+    font-weight: 700;
+    line-height: 1.5;
+  }
+}
+
+.link-widget {
+  .h5 {
+    @include fontCalcSize(24, 18);
+    font-weight: 500;
+    color: $white;
+    font-family: $secondaryFont;
+    margin: 25px 0 12px 0;
+    padding: 0 0 10px 0;
+  }
+
+  ul {
+    li {
+      margin-bottom: 20px;
+      line-height: 21px;
+
+      a {
+        @include fontCalcSize(18, 14);
+        color: $white;
+        display: inline-block;
+        font-weight: 300;
+        line-height: normal;
+        font-family: $secondaryFont;
+
+        &.is--active,
+        &:hover {
+          text-decoration: underline !important;
+        }
+      }
+
+      &.is--active {
+        a {
+          text-decoration: underline !important;
+        }
+      }
+    }
+  }
+}
+.expand-btn{
+  color: $white;
+  &:hover{
+    color: $white;
+  }
+}
+.brand-link{
+  margin-top: 20px;
+    ul{
+        li{
+          margin-bottom: 15px;
+            a{
+              align-items: center;
+              display: flex;
+              i{
+                margin-right: 7px;
+                @include fontCalcSize(18, 14);
+                &.ic-41{
+                @include fontCalcSize(14, 11);
+
+                }
+              }
+                color: $white;
+                &:hover{
+                  color: $iPrimary;
+                }
+            }
+        }
+    }
+}
+
+.sec-copyright {
+  padding: 14px 0;
+  background-color: $white;
+  .fflex{
+    align-items: center;
+  }
+  p {
+    @include fontCalcSize(16, 14);
+    color: $black;
+    margin: 0;
+    font-weight: 500;
+  }
+  .copyright-links {
+    margin-left: auto;
+  }
+  @media (max-width: 991px) {
+    .fflex {
+      flex-direction: column;
+    }
+
+    p {
+      text-align: center;
+    }
+
+    .copyright-links {
+      margin-left: 0;
+      margin-top: 10px;
+    }
+  }
+}
+
+.copyright-links {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+
+  li {
+    padding-left: 12px;
+    margin-left: 12px;
+    position: relative;
+    border-left: 1px solid $black;
+
+    a {
+      @include fontCalcSize(16, 14);
+      color: $black;
+      display: block;
+      line-height: 14px;
+      font-weight: 500;
+
+      &:hover {
+        text-decoration: underline !important;
+      }
+    }
+
+    &.is--active {
+      text-decoration: underline !important;
+    }
+
+    &:first-child {
+      padding-left: 0;
+      margin-left: 0;
+      border-left: 0;
+    }
+  }
+}
+
+.social-area {
+  display: flex;
+  margin-top: 35px;
+  li {
+    margin-right: 20px;
+    .social-icon {
+      width: 31px;
+      height: 31px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      display: flex;
+      margin-bottom: 0;
+      border: 2px solid;
+      color: $white;
+      align-items: center;
+      font-size: 13px;
+
+      &:hover {
+        background-color: $iSecondary;
+        color: $white;
+      }
+    }
+  }
+}
+
+.mini-logo {
+  padding-top: 20px;
+  justify-content: space-between;
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    li {
+      display: flex;
+      align-items: center;
+      margin-right: 20px;
+    }
+    
+  }
+
+  @media (max-width:1600px){
+    ul{
+      li{
+        margin-right: 8px;
+      }
+    }
+  }
+
+  @media (max-width:1199px){
+    ul{
+      li{
+        margin-right: 5px;
+        width: 30%;
+      }
+    }
+  }
+}
+
+.wigi-social{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 20px 0;
+  
+  li{
+      &::before{
+          content: none !important;
+      }
+      &:nth-child(1){
+          a{
+              &:before{
+                  background: #3b5999;
+              }
+          }
+          
+      }
+      &:nth-child(2){
+          a{
+              &:before{
+                  background: #8f4b98;
+              }
+          }
+      }
+      &:nth-child(3){
+          a{
+              &:before{
+                  background: #0a63bc;
+              }
+          }
+      }
+      a{
+          width: 40px;
+          height: 40px;
+          background-color: $white;
+          text-align: center;
+          font-size: 20px;
+          margin: 0 10px;
+          display: block;
+          border-radius: 50%;
+          position: relative;
+          overflow: hidden;
+          border: 2px solid $white;
+          z-index: 1;
+          padding: 0 8px !important;
+
+          &:before{
+              content: "";
+              position: absolute;
+              top: 100%;
+              left: 0;
+              width: 100%;
+              height: 100%;
+              background: #f00;
+              transition: .5s;
+              z-index: 2;
+          }
+
+          .icon{
+              position: relative;
+              color: #262626;
+              transition: .5s;
+              z-index: 3;
+              line-height: 35px;
+          }
+       
+          svg{
+              position: relative;
+              z-index: 3;
+          }
+          &:hover{
+              .icon{
+                  color: $white;
+                  transform: rotateY(360deg);
+              }
+              &:before{
+                  top: 0;
+              }
+              svg{
+                  
+                      path{
+                          stroke: #fff;
+                          fill:#fff;
+                      }
+                 
+                  
+              }
+          }
+      }
+      
+  }
+}

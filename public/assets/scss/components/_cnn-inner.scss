@@ -1,0 +1,97 @@
+.table-area{
+    .table-head{
+        background-color: $red;
+        padding: 15px 10px;
+        border-top-right-radius: 10px;
+        border-top-left-radius: 10px;
+        text-align: center;
+        font-weight: 700;
+        @include fontCalcSize(20, 13);
+        font-family: $secondaryFont;
+
+        li {
+         color: $white;
+         text-align: center;
+  
+        }
+    }
+   .t-body-area{
+    li{
+        background-color: $white;
+        border-bottom: 1px solid $black;
+        padding: 8px 10px;
+        text-align: center; 
+        @include fontCalcSize(13, 12);
+    }
+    
+}
+}
+.bgc-grey{
+    background: $iGray21;
+}
+
+
+.css-box{
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    margin-bottom: 25px;
+    height: calc(100% - 60px);
+
+    .head-area{
+        background-color:  $red;
+        padding: 15px 10px;
+        border-top-right-radius: 10px;
+        border-top-left-radius: 10px;
+        h5{
+             color: $white;
+             @include fontCalcSize(16, 14);
+             font-weight: bold;
+             margin: 0;
+        }
+
+    }
+    .text-area{
+        padding: 10px;
+        border: 1px solid;
+        border-bottom-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+        background-color: $white;
+        height: 100%;
+
+        .img-area{
+            float: left;
+            padding: 5px;
+
+            img{
+                width: 100%;
+            }
+
+            @media (max-width:991px){
+                width: 20%;
+                display: block;
+                margin: 0 auto;
+                float: inherit;
+            }
+        }
+        p{
+            margin: 0;
+            @include fontCalcSize(16, 14);
+            font-weight: 500;
+
+        }
+
+        @media (max-width:991px){
+            text-align: center;
+        }
+    }
+
+    &.sty1 {
+        &:hover {
+            background-color: transparent;
+        }
+    }
+
+    @media (max-width:991px){
+        margin: 25px 0 0px;
+    }
+}

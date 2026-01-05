@@ -1,0 +1,307 @@
+.shape{
+    position: absolute;
+    @media(max-width: 991px){
+        display: none;
+    }
+}
+.y-box{
+    &-1{
+        top: -119px;
+        left: -20px;
+        display: none;
+        svg{
+            rect{
+                fill: $iPrimary;
+            }
+        }
+    }
+    &-2{
+        bottom: -65px;
+        right: -100px;
+        display: none;
+
+        svg{
+            rect{
+                fill: $iPrimary;
+            }
+        }
+    }
+    &-3{
+        background: $iPrimary;
+        height: 126px;
+        width: 5px; 
+        position: absolute;
+        bottom: 7px;
+      
+    }
+    &-4{
+        background: $iPrimary;
+        height: 115px;
+        width: 5px;
+        top: -43px;
+        left: 35px;
+        @media(max-width: 1440px){
+            height: 80px;
+            width: 5px;
+            top: -18px;
+            left: 20px;
+        }
+    }
+    &-5{
+        background-color: $iPrimary;
+        width: 5px;
+        position: absolute;
+        height: 125px;
+        left: 10%;
+        z-index: 1;
+        bottom: -20px;
+    }
+    &-6{
+        bottom: -70px;
+        right: 5px;
+        background: $iPrimary;
+        width: 56px;
+        height: 54px;
+    }
+    &-7{
+        top: 40px;
+        left: -30px;
+        background: $iPrimary;
+        width: 56px;
+        height: 54px;
+        &.right{
+            left: auto;
+            right: -30px;
+        }
+    }
+    &-8{
+        bottom: 35px;
+        left: -110px;
+        background: $iPrimary;
+        width: 88px;
+        height: 86px;
+    }
+    &-9{
+        top: 50%;
+        left: -55px;
+        display: none;
+    }
+  
+}
+.pos{
+ 
+    &-1{
+        top: 0;
+        bottom: 0;
+        right: 0;
+        &.left{
+            right: auto;
+            left: 0;
+            opacity: 0.15;
+        }
+    }
+    &-2{
+        top: -30%;
+        bottom: 0;
+        left: 71%;
+        z-index: -1;
+        right: 0;
+        display: none;
+        svg{
+            max-height: max-content;
+        }
+        &.sty{
+            top: -107%;
+            left: 79%;
+        }
+    }
+    &-3{
+        top: 0;
+        bottom: 0;
+        right: 87%;
+        z-index: -1;
+        display: none;
+        &.sty{
+            top: 0;
+            bottom: inherit;
+            right: inherit;
+            left: -50px;
+        }
+        &.right{
+            left: 91%;
+            right: auto;
+            svg{
+                transform: scaleX(-1);
+            }
+            @media(max-width:1600px){
+                left: 94%;
+            }
+        }
+     
+        @media(max-width:1600px){
+            right: 93%;
+            &.sty{
+                left: 0;
+                right: 91%;
+            }
+        }
+
+        @media(max-width:1199px){
+            display: none;
+        }
+    }
+    &-4{
+        background: $iPrimary;
+        width: 56px;
+        height: 54px;
+        bottom: -30px;
+        right: -30px;
+
+    }
+    &-5{
+        top: 0;
+        bottom: 0;
+        left: 0;
+        opacity: 0.15;
+        z-index: 1;
+    }
+    &-6{
+        bottom: 0;
+        left: 0;
+        z-index: -1;
+        right: 79%;
+        @media(max-width:1199px){
+            display: none;
+        }
+    }
+    &-7{
+        bottom: 0;
+        top: -15px;
+        left: -20%;
+        z-index: -1;
+        right: 0;
+        opacity: 0.2;
+        svg{
+            max-height: none;
+            height: 125%;
+        }
+      
+    }
+  
+
+}
+.blue-line{
+    background: $iSecondary;
+    width: 16%;
+    bottom: 62px;
+    right: -66px;
+    background: #085AB0;
+    height: 5px;
+}
+.y-line{
+    width: 56px;
+    height: 5px;
+    position: absolute;
+    bottom: 50px;
+    left: -25px;
+    background: $iPrimary;
+    @media(max-width:575px){
+        display: none;
+    }
+    &.sty1{
+        width: 9%;
+        left: -27px;
+    }
+    &.sty2{
+        width: 26%;
+        bottom: 78px;
+        right: -129px;
+        left: auto;
+    }
+    &.sty3{
+        width: 52px;
+        bottom: 30px;
+        right: -25px;
+        left: auto;
+    }
+    &.sty4{
+        height: 113px;
+        width: 5px;
+        bottom: -50px;
+        right: 80px;
+        left: auto;
+        &.left{
+            right: auto;
+            left: 80px;
+        }
+    }
+    &.sty5{
+        width: 125px;
+        height: 5px;
+        background: $iPrimary;
+        left: 0;
+        position: relative;
+    }
+    &.sty6{
+        width: 113px;
+        background: $iPrimary;
+        margin: 0 0 20px;
+        position: static;
+    }
+    &.sty7{
+        width: 126px;
+        height: 5px;
+        top: 30px;
+        left: -25px;
+        background: $iPrimary;
+        z-index: 2;
+    }
+    &.sty8{
+        height: 76px;
+        width: 5px;
+        bottom: -25px;
+        left: 20px;
+        background: $black;
+        z-index: 2;
+        &.right{
+            left: auto;
+            right: 20px;
+        }
+    }
+    &.sty9{
+        height: 76px;
+        width: 5px;
+        bottom: -25px;
+        right: 25%;
+        background: $black;
+        z-index: 2;
+        left: auto;
+      
+      
+    }
+    &.sty10{
+        height: 76px;
+        width: 5px;
+        bottom: -35px;
+        right: 22px;
+        left: auto;
+        &.left{
+            right: auto;
+            left: 22px;
+        }
+    }
+}
+.img-rectangle{
+    position: relative;
+    &::before{
+        content: "";
+        position: absolute;
+        right: -10px;
+        bottom: -10px;
+        height: 70%;
+        width: 45%;
+        background: $iPrimary;
+        z-index: -1;
+    }
+}
+

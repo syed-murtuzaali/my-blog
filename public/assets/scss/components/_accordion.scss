@@ -1,0 +1,412 @@
+.menu-acordian{
+    .accord-btn{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 18px 20px 18px 40px;
+        margin-bottom: 0;
+        border-bottom: 1px solid $iGray2;
+        position: relative;
+        a{
+            @include fontCalcSize(25, 16);
+            color:$white;
+            font-weight: 700;
+            font-family: $primaryFont;
+            text-transform: uppercase;
+        }
+        i{
+            padding: 10px;
+            font-size: 8px;
+            display: inline-block;
+            color: $white;
+            transform: rotate(0deg);
+            transition: all .30s ease;
+        }
+    }
+    &.accord-open{
+        .accord-btn{
+            background-color: $iSecondary;
+            width: 100%;
+            a{
+                color: $white;
+            }
+
+            i{
+                display: inline-block;
+                color: $white;
+                transform: rotate(180deg);
+                transition: all .30s ease;
+            }
+        }
+
+    }
+
+    .accord-content{
+        padding-bottom: 0;
+        .tution-detail{
+            &.sty2{
+                @media(max-width:1199px){
+                    width: 1200px;
+                    overflow-x: scroll;
+                
+                }
+            }
+        }
+        .dtd{
+            text-align: center;
+        }
+
+        h4 {
+            color: $black;
+            @include fontCalcSize(20, 14);
+            margin: 10px 0 20px;
+            text-align: center;
+            display: none;
+        }
+      
+    }
+    // &.sty1{
+    //     background-color: $iSecondary;
+    //     width: 20%;
+    // }
+
+}
+
+.faq-acordian{
+    border: 1px solid transparent;
+    margin: 10px 0;
+    .accord-btn{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 18px 20px 18px 40px;
+        margin: 0;
+        position: relative;
+        background-color: $iSecondary;
+
+        a{
+            @include fontCalcSize(15, 14);
+            font-weight: 700;
+            color: $white;
+            font-family: $primaryFont;
+        }
+        i{
+            padding: 10px;
+            font-size: 8px;
+            display: inline-block;
+            color: $white;
+            transform: rotate(0deg);
+            transition: all .30s ease;
+        }
+    }
+    &.accord-open{
+        border-color: $iSecondary;
+        border: 1px solid $white;
+        .accord-btn{
+            background-color: transparent;
+
+            a{
+                color: $iPrimary;
+            }
+
+            i{
+                display: inline-block;
+                color: $white;
+                transform: rotate(180deg);
+                transition: all .30s ease;
+            }
+        }
+
+    }
+
+    .accord-content{
+        padding: 10px 20px 18px 40px;
+    }
+
+}
+.abc{
+    border: 2px solid $white;
+}
+.course-acordian{
+
+    .accord-btn{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 0;
+        margin-bottom: 0;
+        border-bottom: 1px solid $iSecondary;
+        position: relative;
+        a{
+            @include fontCalcSize(22, 14);
+            // color:$white;
+            text-transform: capitalize;
+            font-weight: 400;
+            font-family: $secondaryFont;
+        }
+        i{
+            padding: 10px;
+            @include fontCalcSize(8, 7);
+            display: inline-block;
+            color: $white;
+            transform: rotate(0deg);
+            transition: all .30s ease;
+        }
+    }
+    &.accord-open{
+        .accord-btn{
+            i{
+                display: inline-block;
+                color: $iPrimary;
+                transform: rotate(92deg);
+                transition: all .30s ease;
+            }
+
+            .round-circle {
+                background-color: $iSecondary;
+                border-color: transparent;
+            }
+        }
+
+    }
+
+    .accord-content{
+        padding: 20px 0;
+     
+
+        h4 {
+            color: $iSecondary;
+            @include fontCalcSize(22, 14);
+            margin: 10px 0 20px;
+        }
+    }
+
+}
+
+.accord-content{
+    display: none;
+    ul{
+        li{
+            a{
+                // color: $white !important;
+            }
+        }
+    }
+}
+
+.round-circle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 1px solid $white;
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    color: #fff;
+    background: #fff;
+    @media (max-width:1600px){
+        width: 15px;
+        height: 15px;
+        top: 18px;
+    }
+
+    &.sty1 {
+        top: 25px;
+    }
+}
+
+.tomorrow-div {
+    padding: 30px 30px 50px;
+    background-color: #ffffff26;
+
+    [class^="box-"] {
+        display: none
+    }
+
+    @media (max-width: 1199px) {
+        padding: 30px 30px;
+    }
+
+    @media (max-width: 991px) {
+        padding: 30px;
+        margin-bottom: 20px;
+    }
+}
+
+.anchor-list {
+    display: flex;
+    flex-wrap: wrap;
+
+    h6 {
+        @include fontCalcSize(20, 14);
+        margin-bottom: 15px;
+    }
+
+    >li {
+        flex: 0 0 100%;
+        margin-bottom: 10px;
+
+        a {
+            color: $black;
+            @include fontCalcSize(16, 14);
+            font-weight: 400;
+            display: flex;
+            align-items: center;
+
+            i {
+                margin-right: 10px;
+                @include fontCalcSize(10, 8);
+            }
+
+            &:hover {
+                color: $iSecondary;
+            }
+        }
+
+        &:last-child {
+            margin-bottom: 0px;
+        }
+
+        &.active {
+            a {
+                color: $iSecondary;
+            }
+        }
+    }
+
+    &.style1 {
+        justify-content: space-between;
+
+        >li {
+            flex: 0 0 50%;
+
+            @media(max-width: 1600px) {
+                flex: 0 0 50%;
+            }
+
+            @media(max-width: 767px) {
+                flex: 0 0 100%;
+            }
+
+            a {
+
+                // pointer-events: none;
+                @media(max-width: 1600px) {
+                    display: flex;
+                    align-items: center;
+                }
+            }
+
+            &:hover {
+                a {
+                    color: $iSecondary;
+                }
+            }
+        }
+    }
+}
+
+[class^="box-"] {
+     display: none;
+
+     &.showfirst {
+        display: block;
+    }
+}
+
+
+
+
+
+.tomorrow-sec {
+    &.style1 {
+        .tomorrow-div {
+            padding: 30px 30px 110px;
+            height: 100%;
+            background-color: $iSecondary;
+
+            @media (max-width: 1199px) {
+                padding: 40px 20px;
+            }
+        }
+
+        h5 {
+            display: block;
+            padding-bottom: 15px;
+            border-bottom: 1px solid $iSecondary;
+            padding-right: 30px;
+            @include fontCalcSize(30, 18);
+            color: $white;
+            text-transform: uppercase;
+            text-align: center;
+        }
+    }
+}
+
+.pad-wrap {
+    padding-left: 30px;
+    padding-top: 30px;
+    padding-bottom: 50px;
+    height: 100%;
+    background-color: #ffffff26;
+
+    [class^="box-"] {
+      display: none
+     }
+
+    @media (max-width: 1600px) {
+        padding: 20px;
+    }
+}
+
+.second-tab-list {
+    font-size: 0px;
+    display: block;
+    text-align: center;
+}
+
+.faq-content {
+    p {
+        color: $white;
+        font-weight: 400;
+        line-height: 1.5;
+        @include fontCalcSize(14, 13);
+        margin-bottom: 0;
+    }
+}
+
+.contact-sec{
+    .sec-accordians{
+        .accor-head{
+            border-bottom: 1px solid $iPrimary;
+            max-width: 95%;
+            h5{
+                @include fontCalcSize(18, 14);
+                font-weight: 300;
+                margin-bottom: 20px;
+                padding-left: 20px;
+                position: relative;
+                cursor: pointer;
+                &:before{
+                    content: "";
+                    position: absolute;
+                    height:8px;
+                    width: 8px;
+                    background-color: $iPrimary;
+                    left:0;
+                    border-radius: 50%;
+                    top:8px;
+                }
+            }
+        }
+       
+    }
+    .accor-list{
+        margin-bottom: 20px;
+    }
+    .accord-content{
+        padding: 10px;
+        max-width: 95%;
+
+    }
+}

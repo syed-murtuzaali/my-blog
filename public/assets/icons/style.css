@@ -1,0 +1,168 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('fonts/icomoon.eot?z6x17');
+  src:  url('fonts/icomoon.eot?z6x17#iefix') format('embedded-opentype'),
+    url('fonts/icomoon.ttf?z6x17') format('truetype'),
+    url('fonts/icomoon.woff?z6x17') format('woff'),
+    url('fonts/icomoon.svg?z6x17#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="ic-"], [class*=" ic-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.ic-45:before {
+  content: "\e900";
+}
+.ic-44:before {
+  content: "\e92d";
+}
+.ic-8:before {
+  content: "\e901";
+}
+.ic-10:before {
+  content: "\e902";
+}
+.ic-42:before {
+  content: "\e903";
+}
+.ic-43:before {
+  content: "\e904";
+}
+.ic-40:before {
+  content: "\e905";
+}
+.ic-41:before {
+  content: "\e906";
+}
+.ic-37:before {
+  content: "\e907";
+}
+.ic-38:before {
+  content: "\e908";
+}
+.ic-39:before {
+  content: "\e909";
+}
+.ic-36:before {
+  content: "\e90a";
+}
+.ic-21:before {
+  content: "\e90b";
+}
+.ic-31:before {
+  content: "\e90c";
+}
+.ic-32:before {
+  content: "\e90d";
+}
+.ic-33:before {
+  content: "\e90e";
+}
+.ic-34:before {
+  content: "\e90f";
+}
+.ic-35:before {
+  content: "\e910";
+}
+.ic-29:before {
+  content: "\e911";
+}
+.ic-1:before {
+  content: "\e912";
+}
+.ic-2:before {
+  content: "\e913";
+}
+.ic-3:before {
+  content: "\e914";
+}
+.ic-5:before {
+  content: "\e915";
+}
+.ic-6:before {
+  content: "\e916";
+}
+.ic-7:before {
+  content: "\e917";
+}
+.ic-81:before {
+  content: "\e918";
+}
+.ic-9:before {
+  content: "\e919";
+}
+.ic-101:before {
+  content: "\e91a";
+}
+.ic-11:before {
+  content: "\e91b";
+}
+.ic-12:before {
+  content: "\e91c";
+}
+.ic-13:before {
+  content: "\e91d";
+}
+.ic-14:before {
+  content: "\e91e";
+}
+.ic-15:before {
+  content: "\e91f";
+}
+.ic-16:before {
+  content: "\e920";
+}
+.ic-17:before {
+  content: "\e921";
+}
+.ic-18:before {
+  content: "\e922";
+}
+.ic-19:before {
+  content: "\e923";
+}
+.ic-20:before {
+  content: "\e924";
+}
+.ic-22:before {
+  content: "\e925";
+}
+.ic-23:before {
+  content: "\e926";
+}
+.ic-24:before {
+  content: "\e927";
+}
+.ic-25:before {
+  content: "\e928";
+}
+.ic-26:before {
+  content: "\e929";
+}
+.ic-27:before {
+  content: "\e92b";
+}
+.ic-49:before {
+  content: "\e92a";
+}
+.ic-28:before {
+  content: "\e92c";
+}
+.ic-4:before {
+  content: "\e92e";
+}
